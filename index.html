@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Celestial Cat Sanctuary has rescued hundreds of cats since 2008 and found them new furever homes.">
+        <title>Celestial Cat Sanctuary</title>
+        <meta name="author" content="Ashley Heeke">
+        <link rel="stylesheet" href="jquery-ui-1.14.1.custom/jquery-ui.css">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="sliders.min.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+        <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+        <script src="sliders.min.js"></script>
+        <script src="slideshow.js" defer></script>
+        <script src="tabs.js" defer></script>
+        <script src="postman.js" defer></script>
+        <script src="form.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <div id="brand">
+                <img src="images/logo.png" alt="Celestial Cat Sanctuary logo">
+                <h1>Celestial Cat Sanctuary</h1>
+            </div>
+            <nav>
+                <ul id="menu">
+                    <li><a href="#slideshow">Past Adoptees</a></li>
+                    <li><a href="#current-cats">Current Cats</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="slideshow">
+                <h2>Past Adoptees</h2>
+                <div class="sliders">
+                    <figure class="slides"><img src='images/image2.jpg'></figure>
+                    <figure class="slides"><img src='images/image1.JPG'></figure>
+                    <figure class="slides"><img src='images/image3.jpg'></figure>
+                    <div class="page" id="arrow_right" data-target="next"></div>
+                    <div class="page" id="arrow_left" data-target="prev"></div>
+                    <ul class="pager"></ul>
+                </div>
+            </section>
+
+            <section id="current-cats">
+                <h2>Current Cats</h2>
+                <div id="current">
+
+                </div>
+            </section>
+
+            <section id="about">
+                <h2>About Us</h2>
+                <div id="tabs">
+                    <ul>
+                        <li><a href="#tabs1">Who We Are</a></li>
+                        <li><a href="#tabs2">Our Info</a></li>
+                        <li><a href="#tabs3">Donate</a></li>
+                        <li><a href="#tabs4">Volunteer</a></li>
+                    </ul>
+                    <div id="tabs1">
+                        <p>Celestial Cat Sanctuary was founded in 2008 by Nat and Pricilla after the loss of their beloved cat, Miko. Pricilla is a trained veterinarian, and after owning her own practice for 15 years, she decided she wanted to give back to the community in a different way.</p>
+                        <p>After seeing the rise in stray cats and the overflow of cats in shelters, she bought some land with the help of her wife, Nat, and started their journey of rescuing cats in need. They now employ 15 people and have a steady flow of volunteers who help to keep Celestial Cat Sanctuary running smoothly.</p>
+                    </div>
+                    <div id="tabs2">
+                        <p>Take a scenic drive through the Rocky Mountains until you reach a clearing. Then, take a right at the duck pond and you'll see the beautiful open landscape that has become Celestial Cat Sanctuary.</p>
+                        <h3>Where We Are</h3>
+                        <address>
+                            103 Black Bear Dr.<br>
+                            Monument, CO 80133<br>
+                        </address>
+                        <p>Call Us At: (303) 555-5555!</p>
+                    </div>
+                    <div id="tabs3">
+                        <p>At Celestial Cat Sanctuary, we depend heavily on donations for things like cat food, medical treatment, toys, beds, and everything else the cats need. Please consider a tax-deductable donation to keep us running smoothly.</p>
+                        <a class="ui-button ui-widget ui-corner-all" href="#">Donate Here!</a>
+                    </div>
+                    <div id="tabs4">
+                        <p>We are always looking for dedicated volunteers to help with the day-to-day operations at Celestial Cat Sanctuary.</p>
+                        <a class="ui-button ui-widget ui-corner-all" href="#">Volunteer Application</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Us</h2>
+                <p id="objectDisplay"></p>
+                <form>
+                    <label for="first-name">First Name:<span class="required">*</span></label>
+                    <span class="error-mess">Please enter your first name here</span>
+                    <input type="text" name="first-name" id="first-name">
+
+                    <label for="last-name">Last Name:<span class="required">*</span></label>
+                    <span class="error-mess">Please enter your last name here</span>
+                    <input type="text" name="last-name" id="last-name">
+
+                    <label for="my-email">Email Address:<span class="required">*</span></label>
+                    <span class="error-mess">Please enter your email here</span>
+                    <input type="email" name="my-email" id="my-email">
+
+                    <input type="submit" name="my-submit" id="my-submit">
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>Copyright &copy; 2025 Ashley Heeke. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
